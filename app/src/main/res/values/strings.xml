@@ -11,4 +11,14 @@
     <string name="one_part">1 part</string>
     <string name="two_parts">2 parts</string>
     <string name="invalid_maximum">Enter a maximum between 1 and %1$d.</string>
+    <string name="generator_style">Generator Style</string>
+    <string name="independent_buttons">Independent Buttons</string>
+    <string name="combined_button">Combined Button</string>
+    <string name="part_a_exceptions">Part A Exceptions</string>
+    <string name="part_b_exceptions">Part B Exceptions</string>
+    <string name="save_settings">Save</string>
+    <string name="invalid_exceptions">Enter comma-separated positive whole numbers, such as 5, 8, 12.</string>
+    <string name="no_eligible_numbers">All numbers up to the maximum are excluded.</string>
+    <string name="combined_results">PART A: %1$s\nPART B: %2$s</string>
+    <string name="no_result">—</string>
 </resources>
